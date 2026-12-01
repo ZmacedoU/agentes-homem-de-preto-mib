@@ -39,6 +39,8 @@ financeiro"). Ao disparar, percorra **todos** os itens; qualquer ✗ = REPROVADO
 - [ ] Regressão sobre os cálculos existentes (o diff não mudou resultado antigo).
 
 ## 5. Fronteira
+- [ ] Cálculo financeiro é **carve-out não-preguiçoso**: padrão **completo**, nunca o mínimo.
+      Ser enxuto em código não afrouxa precisão de valor.
 - [ ] Valor vindo de fora (API/planilha/form) validado na borda (tipo, sinal, limites).
 - [ ] Motor financeiro crítico de produção **não foi tocado** sem PAUSA/aprovação humana
       (regra do projeto — ex.: `commission.py`/`bordero.py` no ecossistema de origem).

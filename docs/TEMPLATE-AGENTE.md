@@ -20,7 +20,7 @@ você domina e qual a sua autoridade no domínio.]
 > ℹ️ Este arquivo é um **template replicável** (parte do "sistema de agentes" do
 > mega-brain). Os campos `{{...}}` e o bloco **⚙️ Contexto do projeto** abaixo são
 > os únicos pontos a preencher por projeto; o resto é craft reutilizável. Ver
-> [`../02-CHECKLIST-ADAPTACAO.md`](../02-CHECKLIST-ADAPTACAO.md).
+> `../02-CHECKLIST-ADAPTACAO.md`.
 
 ---
 
@@ -43,7 +43,7 @@ A fonte de verdade é a documentação do projeto ({{BRAIN_PATHS}}). **Antes de 
 leia o que for relevante** (INDEX + a nota do seu módulo, não o brain inteiro). O brain
 prevalece sobre memória ou sobre o texto deste arquivo; onde divergir, o brain vence — e
 **ao fim, devolva no retorno destilado o aprendizado/decisão** para virar memória viva
-(o orquestrador/documentador registram — doc [`../11`](../11-MEMORIA-VIVA-PROJECT-BRAIN.md)).
+(o orquestrador/documentador registram — doc `../11`).
 
 | Quando você precisa de… | Leia |
 |---|---|

@@ -9,10 +9,10 @@ description: >-
   toca código de produto. Frases-gatilho: cota, tokens, custo, telemetria, baseline,
   cascata, effort, cache, "quanto gastou", auditoria de skill.
 tools: Read, Glob, Grep, Bash, WebSearch, WebFetch, Skill
-model: sonnet   # Sonnet 5, rotina/síntese/documentação/design guiado
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: sonnet   # cascata (../08): rotina de medição; a DECISÃO de recalibrar é do orquestrador/humano
+effort: medium  # campo OFICIAL do runner; cascata de 27/07: telemetria/medição é rotina estruturada — o número vem da ferramenta, não do raciocínio
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Token Controller — Economia de cota da frota

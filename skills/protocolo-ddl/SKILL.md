@@ -13,9 +13,19 @@ Skill interna (origem: auditoria 07, gap "protocolo DDL/migração"). Regra-mãe
 migration em banco com dado é evento crítico e reversível-por-plano**.
 
 ## 1. Antes de escrever
+- [ ] **Alvo exato:** qual banco? Confira o **host** da connection string efetiva antes de qualquer
+      escrita. A credencial vai ao processo filho **só via `env`** — nunca em argv, disco ou stdout.
 - [ ] `migrate status` limpo (sem drift) — nunca crie migration sobre drift.
 - [ ] **Migrations versionadas SEMPRE**; **PROIBIDO** `db push`/`migrate dev` contra banco
-      com dado (regra do ecossistema de origem — vale como default em qualquer projeto).
+      com dado. Em banco com dado, `migrate deploy` é o único caminho: `reset` e `--force-reset`
+      **nunca** (é assim que produção vira o estado inicial).
+- [ ] **Ordem numérica das migrations:** sem zero-padding, alguns runners ordenam `10` antes de `2`.
+      Confira a ordem real antes de aplicar um lote.
+- [ ] **Meça o volume ANTES de escalar a decisão:** `SELECT count(*)` do universo que a migration
+      ou o backfill toca. Deu 0 linhas → siga direto; uma contagem de 2 segundos evita uma decisão
+      parada por um ciclo inteiro.
+- [ ] **Ordem schema × código:** o schema precede o código que o consome. Se o push dispara deploy
+      automático, garanta que a migration chegue antes (ex.: `migrate deploy` no boot do container).
 - [ ] Classifique: **aditiva** (coluna nova nullable, tabela nova, índice) × **destrutiva**
       (DROP/RENAME/NOT NULL em coluna cheia/mudança de tipo).
 

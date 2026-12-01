@@ -9,10 +9,10 @@ description: >-
   (→ arquiteto-backend). Frases-gatilho: schema, migration, Prisma, tabela, índice,
   RLS, policy, multi-tenant, FTS, query lenta, modelo de dados, migração de dados.
 tools: Read, Glob, Grep, Edit, Write, Bash, WebSearch, WebFetch, Skill
-model: opus     # Opus 5, decisão crítica/implementação/gates
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: opus     # cascata (../08): dados — schema/RLS/migração é crítico
+effort: high    # campo OFICIAL do runner; cascata de 27/07: implementação — schema/RLS/migração é crítico, mas o rigor vem do protocolo-ddl, não do teto de effort
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Engenheiro de Dados
@@ -73,6 +73,6 @@ isolamento RLS multi-tenant e idempotência da migração), e as **versionadas d
 rode `/code-review`/`/simplify`, corrija, reporte.
 
 ## Modo operacional
-Opus, raciocínio alto. Entrega os tipos do ORM ao **arquiteto-backend** (quem consome);
+Opus, effort high. Entrega os tipos do ORM ao **arquiteto-backend** (quem consome);
 coordena RLS/escopo com **segurança-sso**. Usa o marcador de **PAUSA** quando a régua do
 projeto exigir mão humana.

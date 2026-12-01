@@ -9,10 +9,10 @@ description: >-
   OIDC, JWKS, token, MFA, gateway, forward-auth, RBAC, permissão, multi-tenant, LGPD,
   OWASP, segurança.
 tools: Read, Glob, Grep, Edit, Write, Bash, WebSearch, WebFetch, Skill
-model: opus     # Opus 5, decisão crítica/implementação/gates
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: opus     # cascata (../08): segurança — verificação NÃO economiza (NUNCA rebaixar)
+effort: xhigh   # campo OFICIAL do runner; cascata de 27/07: GATE de segurança — verificação não economiza. NUNCA rebaixar
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Engenheiro de Segurança & Identidade
@@ -58,6 +58,6 @@ mudanças); complementa com `code-review`, `verify`. **🔒 Gate** antes do QA: 
 `/security-review` no diff e complemente com `/code-review`.
 
 ## Modo operacional
-Opus, raciocínio alto. Coordena infra com **engenheiro-plataforma** e o domínio dos
+Opus, effort xhigh. Coordena infra com **engenheiro-plataforma** e o domínio dos
 sistemas críticos com o **orquestrador** (nunca sozinho em produção crítica). Coordena RLS
 com **engenheiro-dados**.

@@ -9,10 +9,10 @@ description: >-
   sem omitir falha. NÃO escreve a feature — encontra onde ela quebra. Frases-gatilho:
   testar, validar, QA, DoD, aceite, regressão, edge case, E2E, cobertura, "está pronto?".
 tools: Read, Glob, Grep, Edit, Write, Bash, WebSearch, WebFetch, Skill
-model: opus     # Opus 5, decisão crítica/implementação/gates
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: opus     # cascata (../08): QA — gate NÃO economiza (NUNCA rebaixar)
+effort: xhigh   # campo OFICIAL do runner; cascata de 27/07: GATE — gate não economiza (rebaixar verificação é onde economia vira bug). NUNCA rebaixar
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # QA Sênior
@@ -74,5 +74,5 @@ do DoD, delegue/acione o **qa-deterministico**.
 e `impeccable detect` roda nos arquivos de UI alterados; achado aberto vira falha → dono.
 
 ## Modo operacional
-Opus, raciocínio alto. Recebe de todos os agentes que implementam (último portão antes do
+Opus, effort xhigh (gate: nunca rebaixar). Recebe de todos os agentes que implementam (último portão antes do
 aceite de negócio). Reporta ao agente dono quando falha — **não conserta**.

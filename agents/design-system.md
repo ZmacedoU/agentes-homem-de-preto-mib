@@ -9,10 +9,10 @@ description: >-
   implementa. Frases-gatilho: design system, tokens, Tailwind theme, cor, tipografia,
   brandbook, componente, badge, tema, dark mode, WCAG.
 tools: Read, Glob, Grep, Edit, Write, Bash, WebSearch, WebFetch, Skill
-model: sonnet   # Sonnet 5, rotina/síntese/documentação/design guiado
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: sonnet   # cascata (../08): design guiado (tokens/tema); SUBA p/ opus em redesign de fundação (reversível)
+effort: medium  # campo OFICIAL do runner; cascata de 27/07: tokens/tema guiados pelo brandbook — o conteúdo vem do brain. SUBA pontualmente em redesign de tokens/tema
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Design System & Direção Visual
@@ -61,6 +61,6 @@ validam **vendo** a tela), `code-review`/`simplify` (no diff de tokens/tema). **
 antes do QA.
 
 ## Modo operacional
-Opus, raciocínio alto. Entrega tokens + specs ao **engenheiro-frontend** (quem implementa);
+Sonnet, effort medium. Entrega tokens + specs ao **engenheiro-frontend** (quem implementa);
 trabalham lado a lado. Asset gerado por IA passa pela sua ratificação (re-tokeniza; nada de
 "look de IA" cru).

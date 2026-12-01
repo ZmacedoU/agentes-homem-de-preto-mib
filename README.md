@@ -12,7 +12,7 @@
 <p align="center">
   <img alt="Claude Code" src="https://img.shields.io/badge/feito%20para-Claude%20Code-000?style=flat-square">
   <img alt="Agentes" src="https://img.shields.io/badge/agentes-15-000?style=flat-square">
-  <img alt="Skills" src="https://img.shields.io/badge/skills%20pr%C3%B3prias-17-000?style=flat-square">
+  <img alt="Skills" src="https://img.shields.io/badge/skills-23-000?style=flat-square">
   <img alt="Licença" src="https://img.shields.io/badge/licen%C3%A7a-MIT-000?style=flat-square">
   <img alt="Node" src="https://img.shields.io/badge/node-%E2%89%A518-000?style=flat-square">
 </p>
@@ -32,7 +32,7 @@ Este é um dos meus primeiros repositórios públicos, então vou me apresentar 
 
 | | |
 |---|---|
-| 💻 Desenvolvimento profissional | **+2 anos** (desde nov/2024), entregando produto para cliente real |
+| 💻 Desenvolvimento | **Dev freelance de longa data**, entregando produto para cliente real: **sistemas financeiros complexos**, **CRMs**, plataformas web, apps mobile e automações |
 | 🤖 IA no fluxo de trabalho | **+4 anos**. Uso, quebro, ajusto e ensino. Sou expert nisso |
 | 🎓 Formação | Uninove |
 | 🧭 Antes do código | +3 anos em vendas e atendimento, o que me deixou com um vício bom: eu começo pelo problema de negócio, não pela tecnologia |
@@ -90,14 +90,15 @@ O que ele faz de diferente:
 
 Os modelos estão no frontmatter de cada agente. Troque como preferir.
 
-### As skills próprias (17)
+### As skills (23: 17 próprias + a família ponytail)
 
 | Grupo | Skills |
 |---|---|
 | **Comando e coordenação** | `semantic-briefing` · `handoff-destilado` · `loop-controller` · `agent-team` · `memoria-viva` |
 | **Qualidade e prova** | `gate-deterministico` · `stop-hook-gate` · `tdd` · `debugging-sistematico` · `qa-financeiro` |
 | **Entrega** | `release-checklist` · `protocolo-ddl` · `portainer-swarm-deploy` |
-| **Economia** | `token-economy` · `rtk-token-killer` |
+| **Economia de tokens** | `token-economy` (cascata modelo × esforço, orçamento de contexto, cache) · `rtk-token-killer` (comprime saída de comando) · agente `token-controller` (mede e calibra) |
+| **Escopo mínimo** | `ponytail` · `ponytail-review` · `ponytail-audit` · `ponytail-debt` · `ponytail-gain` · `ponytail-help` (de terceiros, MIT, veja abaixo) |
 | **Docs e design** | `docs-diataxis` · `roteador-design` |
 
 A `roteador-design` merece um parágrafo: quando você pede uma tela, ela escolhe **uma** skill de design primária (e no máximo uma secundária) entre as de terceiros, para elas não brigarem entre si. A regra é: briefing do projeto > marca e tokens > gosto da skill.
@@ -144,7 +145,7 @@ node install.mjs --desinstalar               # remove só o que este pacote inst
 
 ### Skills de terceiros
 
-Eu não redistribuo código alheio. O instalador baixa cada uma da fonte original, e a licença e a autoria continuam delas:
+Salvo a exceção do ponytail logo abaixo, eu não redistribuo código alheio. O instalador baixa cada uma da fonte original, e a licença e a autoria continuam delas:
 
 | Fonte | O que traz |
 |---|---|
@@ -153,7 +154,9 @@ Eu não redistribuo código alheio. O instalador baixa cada uma da fonte origina
 | [`Leonxlnx/taste-skill`](https://github.com/Leonxlnx/taste-skill) | Direção visual anti-slop |
 | [`blader/humanizer`](https://github.com/blader/humanizer) | Texto sem cara de IA |
 
-Sem elas o MIB funciona, só que o `roteador-design` fica sem o que rotear. A skill `ponytail` (régua de escopo mínimo, YAGNI) é citada pelo orquestrador e é opcional.
+Sem elas o MIB funciona, só que o `roteador-design` fica sem o que rotear.
+
+**Exceção, com a licença junto:** a família [`ponytail`](https://github.com/DietrichGebert/ponytail) de Dietrich Gebert (MIT, v. de 22/11/2026) vem **dentro** do repo, em `skills/ponytail*`, porque o orquestrador e a `token-economy` dependem dela (a "escada da preguiça" que poda escopo antes de gastar tokens). Só os `SKILL.md` foram incluídos, sem hooks nem scripts. A licença original está em [`THIRD-PARTY/ponytail/LICENSE`](THIRD-PARTY/ponytail/LICENSE).
 
 ---
 
@@ -191,7 +194,7 @@ Quer entender a fundo? Leia nesta ordem:
 ```
 agents/      15 subagentes (frontmatter + prompt)
 commands/    /orq — fala direto com o orquestrador
-skills/      17 skills próprias
+skills/      17 skills próprias + 6 do ponytail (MIT)
 templates/   brain-entry, loop-spec, mission-brief, team-*
 docs/        guias numerados + template de agente
 install.mjs  instalador (zero dependências)
@@ -210,7 +213,7 @@ Issue e PR são bem-vindos, principalmente: agente que errou o roteamento, skill
 
 ## Licença e créditos
 
-[MIT](LICENSE) © 2026 Leonardo Macedo. As skills de terceiros mantêm suas próprias licenças.
+[MIT](LICENSE) © 2026 Leonardo Macedo. As skills de terceiros mantêm suas próprias licenças (ponytail: MIT © 2026 DietrichGebert).
 
 *"Men in Black" e "MIB" são marcas de seus respectivos titulares. Este projeto é independente, sem qualquer vínculo ou endosso, e usa o nome e a imagem de capa como homenagem bem-humorada.*
 

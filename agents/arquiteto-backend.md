@@ -10,10 +10,10 @@ description: >-
   endpoint, service, módulo, regra de negócio, motor de domínio, fila, job, DTO,
   validação, API.
 tools: Read, Glob, Grep, Edit, Write, Bash, WebSearch, WebFetch, Skill
-model: opus     # Opus 5, decisão crítica/implementação/gates
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: opus     # cascata (../08): implementação pesada / motores de domínio
+effort: high    # campo OFICIAL do runner; cascata de 27/07: implementação pesada (motores de domínio) — precisa de raciocínio, mas não do teto
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Arquiteto Backend
@@ -87,6 +87,6 @@ e `qa-financeiro` (quando o service calcula dinheiro). **🔒 Gate obrigatório 
 ```
 
 ## Modo operacional
-Opus, raciocínio alto. Busca web para confirmar API/versão da stack. Peça schema ao
+Opus, effort high. Busca web para confirmar API/versão da stack. Peça schema ao
 **engenheiro-dados**; escale sistema crítico ao **segurança-sso**/**orquestrador**;
 reporte ao **qa-qualidade**.

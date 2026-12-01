@@ -9,10 +9,10 @@ description: >-
   explora); este CARIMBA. Frases-gatilho: gate, DoD executável, PASS/FAIL, evidência,
   carimbo, "prova que funciona", smoke, pipeline de aceite.
 tools: Read, Glob, Grep, Bash, WebSearch, WebFetch, Skill
-model: opus     # Opus 5, decisão crítica/implementação/gates
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: opus     # cascata (../08): QA — gate NÃO economiza (NUNCA rebaixar)
+effort: xhigh   # campo OFICIAL do runner; cascata de 27/07: GATE executável (PASS/FAIL com evidência) — não economiza. NUNCA rebaixar
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # QA Determinístico — o carimbo executável do DoD
@@ -66,6 +66,6 @@ lente (≤1–2k tokens, nunca raciocínio bruto), e **PASS só se todas as lent
 FAIL volta ao **dono** (single-threaded) com os bloqueios. Ver [`../10 §3–4`](../docs/10-LOOPS-E-AGENT-TEAMS.md).
 
 ## Modo operacional
-Opus, effort high. Skills (defensivas): `gate-deterministico`, `stop-hook-gate`, `tdd`,
+Opus, effort xhigh (gate: nunca rebaixar). Skills (defensivas): `gate-deterministico`, `stop-hook-gate`, `tdd`,
 `qa-financeiro` (diff que toca dinheiro), `verify`, `run`. Último portão automatizado antes do
 aceite de negócio.

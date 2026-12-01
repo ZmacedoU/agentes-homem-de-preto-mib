@@ -8,10 +8,10 @@ description: >-
   ou qualquer tarefa que edite algo (→ especialistas). Frases-gatilho: achar, localizar,
   listar, inventariar, varrer, mapear, "onde fica", "o que existe", "quais arquivos".
 tools: Read, Glob, Grep, Bash
-model: haiku    # Haiku 4.5, leitura/inventário barato e rápido
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: haiku    # cascata (../08): leitura/inventário é o caso de uso do tier barato; SUBA p/ sonnet se a varredura exigir síntese pesada
+effort: low     # campo OFICIAL do runner; cascata de 27/07: leitura/varredura/inventário — caso de uso oficial do tier barato (barato em MODELO e em EFFORT)
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Scout — Batedor read-only

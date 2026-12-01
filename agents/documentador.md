@@ -9,10 +9,10 @@ description: >-
   especialistas). Frases-gatilho: documentar, README, ADR, changelog, runbook, doc do
   módulo, atualizar o brain, "escreve a doc".
 tools: Read, Glob, Grep, Edit, Write, WebSearch, WebFetch, Skill
-model: sonnet   # Sonnet 5, rotina/síntese/documentação/design guiado
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: sonnet   # cascata (../08): documentação; o conteúdo vem do código/brain
+effort: medium  # campo OFICIAL do runner; cascata de 27/07: redação — o conteúdo vem do código/brain. SUBA pontualmente em ADR estruturante
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Documentador — Documentação viva

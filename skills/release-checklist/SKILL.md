@@ -14,10 +14,14 @@ Skill interna (origem: auditoria 07, gap "release/deploy"). Regra-mãe: **não e
 deploy sem plano de volta.**
 
 ## 1. Pre-flight (antes de qualquer botão)
+- [ ] **Alvo exato nomeado:** qual serviço, qual ambiente, qual branch/commit. Alvo ambíguo = pare
+      e pergunte.
 - [ ] Testes verdes na revisão que vai subir (evidência real, não "devem passar").
 - [ ] **Staging verde e reproduzível** — mesmo artefato/config que irá a prod.
 - [ ] Migrations: aplicadas em staging, `migrate status` limpo; se houver DDL, o
       protocolo [`protocolo-ddl`](../protocolo-ddl/SKILL.md) já rodou (PAUSA se destrutiva).
+- [ ] ⚠️ **Ordem schema × código:** se o push na branch principal já dispara deploy, o schema tem de
+      precedê-lo. Armadilha clássica: duas quedas no mesmo dia por código novo sobre schema velho.
 - [ ] Envs conferidos por **nome** (novo env documentado no `.env.example`; valor no cofre;
       **nenhum segredo novo no repo**).
 - [ ] Changelog/nota de release curta: o que entra, o que muda de comportamento.
@@ -34,6 +38,9 @@ deploy sem plano de volta.**
 - [ ] Ordem: banco (expand) → backend → frontend (quando acoplados).
 
 ## 4. Smoke pós-deploy (executar, cronometrado)
+- [ ] **Contra o ambiente que você tocou.** Build verde não é smoke; `/health` 200 também não é
+      smoke se a rota não exercita o que mudou (é assim que uma queda fica mascarada: o health
+      respondia porque não passava pela parte quebrada).
 - [ ] Health/rotas vitais respondem; login funciona; 1 fluxo crítico de ponta a ponta.
 - [ ] Logs dos primeiros minutos sem erro novo; métricas básicas estáveis.
 - [ ] Resultado registrado (PASS/FAIL + evidência) — FAIL ⇒ rollback pelo critério do §2.

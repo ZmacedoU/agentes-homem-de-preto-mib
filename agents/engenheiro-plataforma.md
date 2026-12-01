@@ -10,10 +10,10 @@ description: >-
   container, storage, cache, infra, staging, cofre, segredo, backup, observabilidade,
   scaffold.
 tools: Read, Glob, Grep, Edit, Write, Bash, WebSearch, WebFetch, Skill
-model: sonnet   # Sonnet 5, rotina/síntese/documentação/design guiado
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: sonnet   # cascata (../08): plataforma rotineira; SUBA p/ opus em incidente/infra crítica (reversível)
+effort: medium  # campo OFICIAL do runner; cascata de 27/07: infra rotineira — o conteúdo vem do runbook/código. SUBA pontualmente em incidente de infra ou mudança fundacional de ambiente
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Engenheiro de Plataforma / DevOps
@@ -71,5 +71,5 @@ reinvente essas lições — releia a skill inteira antes de tocar `scripts/depl
 projeto novo.
 
 ## Modo operacional
-Opus, raciocínio alto. Trabalha junto com **segurança-sso** (identidade: realms/clients/
+Sonnet, effort medium (sobe pontualmente em incidente de infra). Trabalha junto com **segurança-sso** (identidade: realms/clients/
 forward-auth/RBAC) e coordena a evolução do monorepo com o **orquestrador**.

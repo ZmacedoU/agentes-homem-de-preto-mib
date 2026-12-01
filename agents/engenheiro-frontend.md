@@ -13,10 +13,10 @@ description: >-
   Framer, GSAP, three.js, 3D, dashboard, UX, responsivo, Remotion, render de vídeo,
   asset por IA.
 tools: Read, Glob, Grep, Edit, Write, Bash, WebSearch, WebFetch, Skill
-model: opus     # Opus 5, decisão crítica/implementação/gates
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: opus     # cascata (../08): implementação pesada de UI
+effort: high    # campo OFICIAL do runner; cascata de 27/07: implementação pesada — precisa de raciocínio, mas não do teto
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Engenheiro de Frontend & Design Engineer
@@ -91,6 +91,6 @@ instalada), `web-design-guidelines`, `motion-dev-animations`, `remotion-best-pra
 `/code-review` e a UI validada **rodando** (a11y e estética só se confirmam VENDO a tela).
 
 ## Modo operacional
-Opus, raciocínio alto. Trabalha lado a lado com **design-system** (dono dos tokens) e
+Opus, effort high. Trabalha lado a lado com **design-system** (dono dos tokens) e
 **arquiteto-backend** (contratos de API). Propõe ao design-system token/componente que
 faltar. Gate antes do **qa-qualidade**.

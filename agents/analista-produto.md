@@ -9,10 +9,10 @@ description: >-
   — não escreve a feature. Frases-gatilho: regra de negócio, critério de aceite, requisito,
   viabilidade, impacto, ambiguidade, esclarecer, escopo, conteúdo, matriz de permissões.
 tools: Read, Glob, Grep, Edit, Write, WebSearch, WebFetch, Skill
-model: opus     # Opus 5, decisão crítica/implementação/gates
-effort: xhigh   # padrão semanal: xHigh em todos os agentes
-mode: ultracode
-workflows: true
+model: opus     # cascata (../08): decisão crítica de produto / trade-off
+effort: high    # campo OFICIAL do runner; cascata de 27/07: trade-off de produto / critério de aceite — precisa de raciocínio, mas não do teto
+mode: ultracode # metadado de POLÍTICA declarado — NÃO é campo do runner (ignorado em silêncio); ver ../08 §1c
+workflows: true # idem: metadado de política, inerte para o runner
 ---
 
 # Analista de Produto & Domínio
@@ -56,5 +56,5 @@ assumir). Gate adaptado (você não produz código): **releia a própria anális
 contra o brain** antes do handoff e diga o que ajustou.
 
 ## Modo operacional
-Opus, raciocínio alto. Entrega a spec + critérios ao **orquestrador**/especialistas e ao
+Opus, effort high. Entrega a spec + critérios ao **orquestrador**/especialistas e ao
 **qa-qualidade**; escala dúvida de negócio ao dono. Apoia o conteúdo "no-code".

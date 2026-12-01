@@ -1,0 +1,12 @@
+{
+  "name": "agentes-homem-de-preto-mib",
+  "version": "1.0.0",
+  "description": "MIB — o harness pessoal de agentes (orquestrador + especialistas + skills) para Claude Code",
+  "type": "module",
+  "bin": { "mib": "install.mjs" },
+  "files": ["install.mjs", "agents", "commands", "skills", "templates", "docs"],
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "Leonardo Macedo",
+  "keywords": ["claude-code", "agents", "subagents", "skills", "orchestrator", "harness"]
+}

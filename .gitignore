@@ -1,0 +1,3 @@
+node_modules/
+.mib-backup-*/
+*.log

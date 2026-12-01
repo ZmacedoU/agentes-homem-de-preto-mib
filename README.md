@@ -32,7 +32,7 @@ Este é um dos meus primeiros repositórios públicos, então vou me apresentar 
 
 | | |
 |---|---|
-| 💻 Desenvolvimento | **Dev freelance de longa data**, entregando produto para cliente real: **sistemas financeiros complexos**, **CRMs**, plataformas web, apps mobile e automações |
+| 💻 Engenharia de software | **+4 anos na área**. Engenheiro de software com ampla experiência e tempo de mercado, entregando produto para cliente real: **sistemas financeiros complexos**, **CRMs**, plataformas web, apps mobile e automações |
 | 🤖 IA no fluxo de trabalho | **+4 anos**. Uso, quebro, ajusto e ensino. Sou expert nisso |
 | 🎓 Formação | Uninove |
 | 🧭 Antes do código | +3 anos em vendas e atendimento, o que me deixou com um vício bom: eu começo pelo problema de negócio, não pela tecnologia |
